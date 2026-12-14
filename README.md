@@ -3,7 +3,23 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 <em># Hi, I'm Ziko 👋
+
+🎓 I'm a **Smart Supply Chain & Logistics student at ENSIAS, Morocco**.
+
+💻 I'm interested in **Software Development, Data Science, Artificial Intelligence, and Supply Chain Optimization**.
+
+🚀 Currently learning and improving my skills in:
+- Python & C Programming
+- HTML & Web Development
+- Excel & Power BI
+- Data Analysis and AI
+
+🛠️ Working on personal projects such as **SmartLog**, exploring how technology can improve logistics and last-mile delivery.
+
+📚 Always curious, always learning, and motivated to turn ideas into practical solutions.
+
+<b>My goal:</b> Combine technology, data, and logistics to build smarter and more efficient solutions.</em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
