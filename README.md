@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em># Hi, I'm Ziko 👋
+- 💡 <em># Hi, I'm Zakaria 👋
 
 🎓 I'm a **Smart Supply Chain & Logistics student at ENSIAS, Morocco**.
 
